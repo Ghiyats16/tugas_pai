@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/linimasa", "destination": "/linimasa.html" },
+    { "source": "/",          "destination": "/index.html" }
+  ]
+}
